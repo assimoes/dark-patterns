@@ -16,7 +16,7 @@ convertidos no carregamento.
 
 ### `ZIP` e `RUN` (constantes)
 O `ZIP` aponta para a exportação analítica; o `RUN` escolhe a execução em análise (a 2 é a de
-referência, a adjudicada). Tudo o resto lê estas duas constantes, pelo que mudar de execução é
+referência, a do painel de pesos abertos). Tudo o resto lê estas duas constantes, pelo que mudar de execução é
 mudar uma linha e correr de novo.
 
 ### `open_zip(filename=None)`
